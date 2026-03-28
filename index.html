@@ -1,0 +1,1175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO -->
+  <title>Coral &amp; Atlantic | Luxury Real Estate in Miami</title>
+  <meta name="description" content="Coral & Atlantic is Miami's most distinguished luxury real estate agency. For over 15 years, we've connected discerning clients with extraordinary waterfront estates, penthouses, and iconic residences." />
+  <meta name="keywords" content="luxury real estate miami, waterfront homes, miami penthouses, coral gables real estate, fisher island, brickell" />
+  <meta name="author" content="Coral & Atlantic" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- OG -->
+  <meta property="og:title" content="Coral & Atlantic | Luxury Real Estate in Miami" />
+  <meta property="og:description" content="Miami's most distinguished luxury real estate agency — where extraordinary living begins." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://coralandatlantic.com" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1200&h=630&fit=crop" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌊</text></svg>" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Preconnect fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+<body>
+
+<!-- ── Progress bar ───────────────────────────── -->
+<div id="progressBar" role="progressbar" aria-hidden="true"></div>
+
+<!-- ── Custom cursor ──────────────────────────── -->
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+<!-- ── Back to top ────────────────────────────── -->
+<button id="backToTop" aria-label="Back to top">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+</button>
+
+<!-- ═══════════════════════════════════════════════
+     NAVBAR
+═══════════════════════════════════════════════ -->
+<nav id="navbar" aria-label="Main navigation">
+  <div class="container">
+    <div class="nav-wrap">
+      <a href="#home" class="nav-logo" aria-label="Coral &amp; Atlantic - Home">Coral &amp; Atlantic</a>
+
+      <div class="nav-links" role="list">
+        <a href="#home" class="is-active" role="listitem">Home</a>
+        <a href="#properties" role="listitem">Properties</a>
+        <a href="#about" role="listitem">About</a>
+        <a href="#services" role="listitem">Services</a>
+        <a href="#team" role="listitem">Team</a>
+        <a href="#contact" role="listitem">Contact</a>
+      </div>
+
+      <div class="nav-right">
+        <a href="tel:+13055550199" class="nav-phone">(305) 555-0199</a>
+        <a href="#contact" class="btn btn-coral nav-cta">Private Consultation</a>
+      </div>
+
+      <button class="nav-burger" id="navBurger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Navigation menu">
+  <a href="#home">Home</a>
+  <a href="#properties">Properties</a>
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#team">Team</a>
+  <a href="#contact">Contact</a>
+  <a href="#contact" class="mobile-menu-cta">Private Consultation</a>
+</div>
+
+<!-- ═══════════════════════════════════════════════
+     HERO
+═══════════════════════════════════════════════ -->
+<section class="hero" id="home" aria-label="Hero section">
+  <div class="hero-bg">
+    <img
+      src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1800&q=85"
+      alt="Luxury Miami waterfront estate with ocean panorama"
+      fetchpriority="high"
+    />
+    <div class="hero-overlay" aria-hidden="true"></div>
+    <div class="hero-grain" aria-hidden="true"></div>
+    <div class="hero-bottom-fade" aria-hidden="true"></div>
+  </div>
+
+  <div class="hero-body">
+    <div class="container hero-content">
+      <div class="hero-eyebrow" aria-label="Established 2008 - Miami's Distinguished Real Estate">
+        <span class="line" aria-hidden="true"></span>
+        <span>Miami's Distinguished Real Estate · Est. 2008</span>
+      </div>
+
+      <h1 class="hero-title">
+        Where <em>Extraordinary</em><br />Living Begins
+      </h1>
+
+      <p class="hero-sub">
+        For over fifteen years, we've connected discerning clients with Miami's most exceptional properties. From oceanfront estates to iconic penthouses, we curate homes that define a lifestyle.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#properties" class="btn btn-coral">
+          Explore Properties
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <a href="#about" class="btn btn-outline-w">Our Story</a>
+      </div>
+    </div>
+
+    <!-- Stats strip -->
+    <div class="hero-stats" aria-label="Agency statistics">
+      <div class="container">
+        <div class="hero-stats-inner">
+          <div class="hero-stat">
+            <span class="n" data-count="2.5" data-prefix="$" data-suffix="B+">$2.5B+</span>
+            <span class="l">Total Sales Volume</span>
+          </div>
+          <div class="hero-stat">
+            <span class="n" data-count="500" data-suffix="+">500+</span>
+            <span class="l">Properties Sold</span>
+          </div>
+          <div class="hero-stat">
+            <span class="n" data-count="15" data-suffix="">15</span>
+            <span class="l">Years of Excellence</span>
+          </div>
+          <div class="hero-stat">
+            <span class="n" data-count="98" data-suffix="%">98%</span>
+            <span class="l">Client Satisfaction</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-scroll-hint" aria-hidden="true">Scroll</div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     SEARCH BAR
+═══════════════════════════════════════════════ -->
+<div class="search-bar-wrap" role="search" aria-label="Property search">
+  <div class="container">
+    <div class="search-bar">
+      <div class="search-group">
+        <label for="s-loc">Location</label>
+        <select id="s-loc" aria-label="Select neighborhood">
+          <option value="">Select neighborhood</option>
+          <option>Fisher Island</option>
+          <option>Miami Beach — North Beach</option>
+          <option>Miami Beach — Mid-Beach</option>
+          <option>Miami Beach — South Beach</option>
+          <option>Brickell</option>
+          <option>Coconut Grove</option>
+          <option>Coral Gables</option>
+          <option>Key Biscayne</option>
+          <option>Venetian Islands</option>
+          <option>Edgewater</option>
+          <option>Star Island</option>
+        </select>
+      </div>
+      <div class="search-group">
+        <label for="s-type">Property Type</label>
+        <select id="s-type" aria-label="Select property type">
+          <option value="">Select type</option>
+          <option>Waterfront Estate</option>
+          <option>Penthouse</option>
+          <option>Single Family Home</option>
+          <option>Condominium</option>
+          <option>New Development</option>
+          <option>Villa</option>
+        </select>
+      </div>
+      <div class="search-group">
+        <label for="s-price">Price Range</label>
+        <select id="s-price" aria-label="Select price range">
+          <option value="">Select range</option>
+          <option>Under $2M</option>
+          <option>$2M – $5M</option>
+          <option>$5M – $10M</option>
+          <option>$10M – $20M</option>
+          <option>$20M – $35M</option>
+          <option>$35M+</option>
+        </select>
+      </div>
+      <button class="search-submit" id="searchBtn" aria-label="Search properties">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        Search Properties
+      </button>
+    </div>
+    <div class="search-meta" aria-label="Listing summary">
+      <span><b>78</b> Active Listings</span>
+      <span class="sep" aria-hidden="true">·</span>
+      <span><b>$4.2M</b> Average Price</span>
+      <span class="sep" aria-hidden="true">·</span>
+      <span><b>12</b> New This Week</span>
+      <span class="sep" aria-hidden="true">·</span>
+      <span><b>6</b> Price Reductions</span>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════
+     PROPERTIES
+═══════════════════════════════════════════════ -->
+<section class="properties" id="properties" aria-label="Featured properties">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="tag" data-reveal>Featured Properties</div>
+        <h2 class="display" data-reveal data-reveal-delay="1" style="font-size:clamp(2rem,3.5vw,3rem)">
+          Exceptional Homes for<br /><em>Extraordinary Living</em>
+        </h2>
+      </div>
+      <div class="section-head-r" data-reveal data-reveal-delay="2">
+        <p>Hand-selected properties representing the finest waterfront estates, penthouses, and residences Miami has to offer.</p>
+        <a href="#contact" class="btn btn-ghost">
+          Request Full Portfolio
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- Main grid: hero left + 2 stacked right -->
+    <div class="prop-grid-main">
+
+      <!-- HERO LISTING -->
+      <div class="hero-listing" data-reveal>
+        <article class="prop-card"
+          data-modal="true"
+          data-price="$28,500,000"
+          data-loc="Fisher Island"
+          data-name="Oceanfront Estate at Fisher Island"
+          data-addr="5 Fisher Island Drive, Fisher Island, FL"
+          data-desc="This extraordinary oceanfront estate represents the pinnacle of Florida luxury living. Positioned on the ultra-exclusive Fisher Island, accessible only by private ferry, this residence commands panoramic Atlantic Ocean views from every principal room. The estate showcases museum-quality finishes throughout: hand-selected Italian marble floors, custom bronze fixtures, and floor-to-ceiling impact glass that frames the endless horizon. The primary suite occupies the entire east wing, featuring dual bathrooms with soaking tubs overlooking the sea. A private dock accommodates vessels up to 80 feet."
+          data-beds="7" data-baths="8" data-sqft="8,450"
+          data-img="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1200&h=800&fit=crop&auto=format&q=80"
+          data-agent-name="Victoria Ashworth" data-agent-title="Founding Partner"
+          data-agent-img="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=200&h=200&fit=crop&auto=format&q=80"
+          data-agent-phone="(305) 555-0210"
+          data-features='["Private 80ft dock","Infinity-edge pool","Home theater & wine cellar","Smart home automation","6-car climate-controlled garage","Private helipad access"]'
+          aria-label="Oceanfront Estate at Fisher Island - $28,500,000">
+          <div class="prop-card-img">
+            <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=900&h=700&fit=crop&auto=format&q=80" alt="Oceanfront Estate at Fisher Island — beachfront luxury mansion" loading="lazy" />
+            <div class="prop-img-scrim" aria-hidden="true"></div>
+            <div class="prop-badges">
+              <span class="badge badge-dark">Exclusive</span>
+              <span class="badge badge-light">Waterfront</span>
+            </div>
+            <div class="prop-quick" aria-hidden="true">
+              <button class="prop-quick-btn" title="Save listing">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+              </button>
+              <button class="prop-quick-btn" title="Share listing">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+              </button>
+            </div>
+          </div>
+          <div class="prop-body">
+            <div class="prop-price">$28,500,000</div>
+            <div class="prop-loc">Fisher Island</div>
+            <div class="prop-name">Oceanfront Estate at Fisher Island</div>
+            <div class="prop-addr">5 Fisher Island Drive</div>
+            <p class="prop-desc">This extraordinary oceanfront estate represents the pinnacle of Florida luxury living. Positioned on ultra-exclusive Fisher Island, this residence commands panoramic Atlantic Ocean views from every principal room.</p>
+            <div class="prop-stats">
+              <div class="prop-stat">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                <b>7</b>&nbsp;Beds
+              </div>
+              <div class="prop-stat">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10H3M21 10a2 2 0 012 2v6a2 2 0 01-2 2H3a2 2 0 01-2-2v-6a2 2 0 012-2M21 10V6a2 2 0 00-2-2H5a2 2 0 00-2 2v4"/></svg>
+                <b>8</b>&nbsp;Baths
+              </div>
+              <div class="prop-stat">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/></svg>
+                <b>8,450</b>&nbsp;sq ft
+              </div>
+            </div>
+            <div class="prop-link">
+              View Property Details
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Stacked right column -->
+      <div style="display:flex;flex-direction:column;gap:22px">
+        <article class="prop-card landscape" data-reveal data-reveal-delay="1"
+          data-modal="true"
+          data-price="$18,750,000"
+          data-loc="Mid-Beach"
+          data-name="The Crown Penthouse at Faena House"
+          data-addr="3315 Collins Avenue, PH, Miami Beach, FL"
+          data-desc="A full-floor penthouse atop the iconic Faena House, offering 360-degree views of the Atlantic Ocean and Biscayne Bay. This architectural masterpiece features a private rooftop pool, outdoor entertaining terrace, and interiors curated by globally recognized designers."
+          data-beds="5" data-baths="6" data-sqft="8,200"
+          data-img="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200&h=800&fit=crop&auto=format&q=80"
+          data-agent-name="Marcus Chen-Ramirez" data-agent-title="Senior Partner"
+          data-agent-img="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&h=200&fit=crop&auto=format&q=80"
+          data-agent-phone="(305) 555-0215"
+          data-features='["Private rooftop pool","Full-floor layout with private elevator","360° panoramic views","Designer furnished","Direct beach access","Faena House amenities"]'
+          aria-label="The Crown Penthouse at Faena House - $18,750,000">
+          <div class="prop-card-img">
+            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&h=450&fit=crop&auto=format&q=80" alt="Crown Penthouse at Faena House — full-floor luxury penthouse" loading="lazy" />
+            <div class="prop-img-scrim" aria-hidden="true"></div>
+            <div class="prop-badges">
+              <span class="badge badge-light">Penthouse</span>
+            </div>
+          </div>
+          <div class="prop-body">
+            <div class="prop-price">$18,750,000</div>
+            <div class="prop-loc">Mid-Beach · Miami Beach</div>
+            <div class="prop-name">The Crown Penthouse at Faena House</div>
+            <div class="prop-addr">3315 Collins Avenue, PH</div>
+            <div class="prop-stats">
+              <div class="prop-stat"><b>5</b>&nbsp;Beds</div>
+              <div class="prop-stat"><b>6</b>&nbsp;Baths</div>
+              <div class="prop-stat"><b>8,200</b>&nbsp;sq ft</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="prop-card landscape" data-reveal data-reveal-delay="2"
+          data-modal="true"
+          data-price="$15,900,000"
+          data-loc="Venetian Islands"
+          data-name="Venetian Islands Modern Masterpiece"
+          data-addr="1234 San Marco Island, Miami, FL"
+          data-desc="An architectural triumph set along 120 feet of direct Biscayne Bay frontage on the private Venetian Islands. Designed by a celebrated Miami architect, this home blends clean lines with tropical materials to create an indoor-outdoor living experience unlike any other."
+          data-beds="6" data-baths="7" data-sqft="9,800"
+          data-img="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=1200&h=800&fit=crop&auto=format&q=80"
+          data-agent-name="Isabella Vega-Martinez" data-agent-title="Director of Estates"
+          data-agent-img="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=200&h=200&fit=crop&auto=format&q=80"
+          data-agent-phone="(305) 555-0220"
+          data-features='["120ft bay frontage","Infinity-edge pool and spa","Private dock","Climate wine cellar","Separate guest quarters","Roof terrace with summer kitchen"]'
+          aria-label="Venetian Islands Modern Masterpiece - $15,900,000">
+          <div class="prop-card-img">
+            <img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=800&h=450&fit=crop&auto=format&q=80" alt="Venetian Islands modern luxury home with bay frontage" loading="lazy" />
+            <div class="prop-img-scrim" aria-hidden="true"></div>
+            <div class="prop-badges">
+              <span class="badge badge-light">Waterfront</span>
+            </div>
+          </div>
+          <div class="prop-body">
+            <div class="prop-price">$15,900,000</div>
+            <div class="prop-loc">Venetian Islands · Miami</div>
+            <div class="prop-name">Venetian Islands Modern Masterpiece</div>
+            <div class="prop-addr">1234 San Marco Island</div>
+            <div class="prop-stats">
+              <div class="prop-stat"><b>6</b>&nbsp;Beds</div>
+              <div class="prop-stat"><b>7</b>&nbsp;Baths</div>
+              <div class="prop-stat"><b>9,800</b>&nbsp;sq ft</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <!-- Secondary 3-up grid -->
+    <div class="prop-grid-secondary" style="margin-top:22px">
+
+      <article class="prop-card portrait" data-reveal
+        data-modal="true"
+        data-price="$22,000,000"
+        data-loc="Key Biscayne"
+        data-name="Key Biscayne Oceanfront Sanctuary"
+        data-addr="350 Ocean Drive, Key Biscayne, FL"
+        data-desc="A rare ocean-to-bay estate on Key Biscayne with 200+ feet of combined waterfront. Lush tropical grounds envelop this stunning home, featuring a beach volleyball court, multiple pools, and a private entertainment pavilion."
+        data-beds="6" data-baths="8" data-sqft="11,000"
+        data-img="https://images.unsplash.com/photo-1600047509358-9dc75507daeb?w=1200&h=800&fit=crop&auto=format&q=80"
+        data-agent-name="Victoria Ashworth" data-agent-title="Founding Partner"
+        data-agent-img="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=200&h=200&fit=crop&auto=format&q=80"
+        data-agent-phone="(305) 555-0210"
+        data-features='["Ocean-to-bay estate","Two guesthouses","Private beach access","Resort-style pool complex","Fitness center & spa","200ft total waterfront"]'
+        aria-label="Key Biscayne Oceanfront Sanctuary - $22,000,000">
+        <div class="prop-card-img">
+          <img src="https://images.unsplash.com/photo-1600047509358-9dc75507daeb?w=600&h=750&fit=crop&auto=format&q=80" alt="Key Biscayne oceanfront estate with private beach" loading="lazy" />
+          <div class="prop-img-scrim" aria-hidden="true"></div>
+          <div class="prop-badges">
+            <span class="badge badge-dark">Exclusive</span>
+            <span class="badge badge-light">Waterfront</span>
+          </div>
+        </div>
+        <div class="prop-body">
+          <div class="prop-price">$22,000,000</div>
+          <div class="prop-loc">Key Biscayne</div>
+          <div class="prop-name">Key Biscayne Oceanfront Sanctuary</div>
+          <div class="prop-addr">350 Ocean Drive</div>
+          <div class="prop-stats">
+            <div class="prop-stat"><b>6</b>&nbsp;Beds</div>
+            <div class="prop-stat"><b>8</b>&nbsp;Baths</div>
+            <div class="prop-stat"><b>11,000</b>&nbsp;sq ft</div>
+          </div>
+          <div class="prop-link">View Details <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
+        </div>
+      </article>
+
+      <article class="prop-card portrait" data-reveal data-reveal-delay="1"
+        data-modal="true"
+        data-price="$9,850,000"
+        data-loc="Coral Gables"
+        data-name="Granada Boulevard Historic Estate"
+        data-addr="1450 Granada Boulevard, Coral Gables, FL"
+        data-desc="A landmark Coral Gables Mediterranean Revival estate, meticulously restored and updated for modern luxury living. Original architectural details — barrel-tile roof, Oolite limestone walls, arched loggias — are complemented by contemporary interiors and a resort-style rear garden."
+        data-beds="5" data-baths="6" data-sqft="7,200"
+        data-img="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=1200&h=800&fit=crop&auto=format&q=80"
+        data-agent-name="Isabella Vega-Martinez" data-agent-title="Director of Estates"
+        data-agent-img="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=200&h=200&fit=crop&auto=format&q=80"
+        data-agent-phone="(305) 555-0220"
+        data-features='["Landmark Mediterranean Revival","Fully restored 1928 original","Resort-style garden","Coral Gables permitted pool","Chef-designed kitchen","Three-car garage"]'
+        aria-label="Granada Boulevard Historic Estate - $9,850,000">
+        <div class="prop-card-img">
+          <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=600&h=750&fit=crop&auto=format&q=80" alt="Coral Gables Mediterranean Revival historic estate" loading="lazy" />
+          <div class="prop-img-scrim" aria-hidden="true"></div>
+          <div class="prop-badges">
+            <span class="badge badge-coral">New</span>
+          </div>
+        </div>
+        <div class="prop-body">
+          <div class="prop-price">$9,850,000</div>
+          <div class="prop-loc">Coral Gables</div>
+          <div class="prop-name">Granada Boulevard Historic Estate</div>
+          <div class="prop-addr">1450 Granada Boulevard</div>
+          <div class="prop-stats">
+            <div class="prop-stat"><b>5</b>&nbsp;Beds</div>
+            <div class="prop-stat"><b>6</b>&nbsp;Baths</div>
+            <div class="prop-stat"><b>7,200</b>&nbsp;sq ft</div>
+          </div>
+          <div class="prop-link">View Details <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
+        </div>
+      </article>
+
+      <article class="prop-card portrait" data-reveal data-reveal-delay="2"
+        data-modal="true"
+        data-price="$6,400,000"
+        data-loc="Brickell"
+        data-name="Brickell City Centre Penthouse"
+        data-addr="801 S Miami Avenue, PH 4, Miami, FL"
+        data-desc="Sky-high luxury in the heart of Brickell. This full-floor penthouse offers 270-degree panoramic views of the Miami skyline, Biscayne Bay, and the Atlantic Ocean. Features include a wraparound terrace spanning 1,800 square feet, a private rooftop plunge pool, and a chef's kitchen with Sub-Zero and Wolf appliances."
+        data-beds="4" data-baths="4" data-sqft="4,100"
+        data-img="https://images.unsplash.com/photo-1615873968403-89e068629265?w=1200&h=800&fit=crop&auto=format&q=80"
+        data-agent-name="Marcus Chen-Ramirez" data-agent-title="Senior Partner"
+        data-agent-img="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&h=200&fit=crop&auto=format&q=80"
+        data-agent-phone="(305) 555-0215"
+        data-features='["270° panoramic views","1,800sf wraparound terrace","Private rooftop plunge pool","Sub-Zero & Wolf appliances","Private elevator lobby","2 dedicated parking spaces"]'
+        aria-label="Brickell City Centre Penthouse - $6,400,000">
+        <div class="prop-card-img">
+          <img src="https://images.unsplash.com/photo-1615873968403-89e068629265?w=600&h=750&fit=crop&auto=format&q=80" alt="Brickell penthouse with panoramic city and bay views" loading="lazy" />
+          <div class="prop-img-scrim" aria-hidden="true"></div>
+          <div class="prop-badges">
+            <span class="badge badge-light">Penthouse</span>
+          </div>
+        </div>
+        <div class="prop-body">
+          <div class="prop-price">$6,400,000</div>
+          <div class="prop-loc">Brickell · Downtown Miami</div>
+          <div class="prop-name">Brickell City Centre Penthouse</div>
+          <div class="prop-addr">801 S Miami Ave, PH 4</div>
+          <div class="prop-stats">
+            <div class="prop-stat"><b>4</b>&nbsp;Beds</div>
+            <div class="prop-stat"><b>4</b>&nbsp;Baths</div>
+            <div class="prop-stat"><b>4,100</b>&nbsp;sq ft</div>
+          </div>
+          <div class="prop-link">View Details <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     ABOUT
+═══════════════════════════════════════════════ -->
+<section class="about" id="about" aria-label="About Coral and Atlantic">
+  <div class="container">
+    <div class="about-inner">
+      <div class="about-text">
+        <div class="tag" data-reveal>Curated Since 2008</div>
+        <h2 class="display" data-reveal data-reveal-delay="1" style="font-size:clamp(2rem,3.5vw,3rem)">
+          More Than Agents.<br /><em>Trusted Partners.</em>
+        </h2>
+        <div class="divider" data-reveal data-reveal-delay="2"></div>
+        <p class="body" data-reveal data-reveal-delay="2">
+          We don't just facilitate transactions — we build lasting relationships. Our commitment to excellence and absolute discretion has made us the first choice of Miami's most discerning clients. Every engagement begins with listening, and ends with results that exceed expectations.
+        </p>
+
+        <div class="pillars">
+          <div class="pillar" data-reveal data-reveal-delay="1">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div>
+              <div class="pillar-title">Exclusive Access</div>
+              <p class="pillar-desc">Privileged access to off-market properties and exclusive listings unavailable elsewhere. Our network ensures you see opportunities before they reach the public.</p>
+            </div>
+          </div>
+          <div class="pillar" data-reveal data-reveal-delay="2">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+            </div>
+            <div>
+              <div class="pillar-title">White-Glove Service</div>
+              <p class="pillar-desc">Dedicated luxury specialists who understand the nuances of high-value transactions. Every detail managed with precision and complete discretion.</p>
+            </div>
+          </div>
+          <div class="pillar" data-reveal data-reveal-delay="3">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+            </div>
+            <div>
+              <div class="pillar-title">Market Intelligence</div>
+              <p class="pillar-desc">Deep understanding of micro-markets, investment potential, and emerging opportunities — insights that inform confident, timely decisions.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-stat-row" data-reveal>
+          <div class="about-mini">
+            <span class="val">$2.5B+</span>
+            <span class="key">Career Sales</span>
+          </div>
+          <div class="about-mini">
+            <span class="val">98%</span>
+            <span class="key">Avg. List Price Achieved</span>
+          </div>
+          <div class="about-mini">
+            <span class="val">500+</span>
+            <span class="key">Luxury Transactions</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-visual" data-reveal>
+        <img
+          class="about-img-main"
+          src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&h=1000&fit=crop&auto=format&q=80"
+          alt="Stunning interior of a Coral & Atlantic luxury property with ocean views"
+          loading="lazy"
+        />
+        <div class="about-badge" aria-label="98% client satisfaction rate">
+          <span class="big">98%</span>
+          <p>Client satisfaction rate — based on post-closing surveys</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     SERVICES
+═══════════════════════════════════════════════ -->
+<section class="services" id="services" aria-label="Our services">
+  <div class="container">
+    <div style="text-align:center;max-width:540px;margin:0 auto 56px">
+      <div class="tag" data-reveal style="justify-content:center">What We Offer</div>
+      <h2 class="display" data-reveal data-reveal-delay="1" style="font-size:clamp(2rem,3.5vw,3rem);margin:12px 0">
+        Expert <em>Services</em>
+      </h2>
+      <p data-reveal data-reveal-delay="2" style="font-size:.9rem;color:var(--mid);line-height:1.85">Comprehensive luxury real estate services tailored to Miami's most discerning buyers, sellers, and investors.</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card" data-reveal>
+        <div class="service-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </div>
+        <div class="service-title">Buyer Representation</div>
+        <p class="service-desc">Comprehensive search and acquisition services. We leverage our exclusive network to find properties — including off-market opportunities — that perfectly match your vision and lifestyle.</p>
+      </div>
+      <div class="service-card" data-reveal data-reveal-delay="1">
+        <div class="service-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        </div>
+        <div class="service-title">Seller Representation</div>
+        <p class="service-desc">Strategic pricing, bespoke marketing, and access to a global network of qualified buyers. We consistently achieve asking price — or above — for our sellers.</p>
+      </div>
+      <div class="service-card" data-reveal data-reveal-delay="2">
+        <div class="service-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+        </div>
+        <div class="service-title">Investment Advisory</div>
+        <p class="service-desc">Data-driven insights into Miami's luxury investment landscape. From pre-construction to income-producing estates, we identify assets positioned for exceptional returns.</p>
+      </div>
+      <div class="service-card" data-reveal data-reveal-delay="3">
+        <div class="service-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+        </div>
+        <div class="service-title">Relocation Services</div>
+        <p class="service-desc">Seamless transition management for domestic and international clients — coordinating every aspect of your move with the precision and discretion you deserve.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     TEAM
+═══════════════════════════════════════════════ -->
+<section class="team" id="team" aria-label="Our team">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="tag" data-reveal>Our Team</div>
+        <h2 class="display" data-reveal data-reveal-delay="1" style="font-size:clamp(2rem,3.5vw,3rem)">
+          Meet Your Luxury<br /><em>Specialists</em>
+        </h2>
+      </div>
+      <div class="section-head-r" data-reveal data-reveal-delay="2">
+        <p>A team of exceptional professionals united by a passion for extraordinary properties and an unwavering commitment to client success.</p>
+        <a href="#contact" class="btn btn-ghost">
+          Schedule a Meeting
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="team-grid">
+      <article class="agent-card" data-reveal>
+        <div class="agent-photo">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=500&fit=crop&auto=format&q=80" alt="Victoria Ashworth, Founding Partner at Coral & Atlantic" loading="lazy" />
+          <div class="agent-overlay" aria-hidden="true">
+            <div class="agent-socials">
+              <a href="#" class="agent-soc" aria-label="Victoria's Instagram">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              </a>
+              <a href="#" class="agent-soc" aria-label="Victoria's LinkedIn">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="agent-body">
+          <div class="agent-name">Victoria Ashworth</div>
+          <div class="agent-role">Founding Partner</div>
+          <div class="agent-kpis">
+            <div class="agent-kpi"><span class="v">$2.5B+</span><span class="k">Sales Volume</span></div>
+            <div class="agent-kpi"><span class="v">187</span><span class="k">Transactions</span></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="agent-card" data-reveal data-reveal-delay="1">
+        <div class="agent-photo">
+          <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=500&fit=crop&auto=format&q=80" alt="Marcus Chen-Ramirez, Senior Partner at Coral & Atlantic" loading="lazy" />
+          <div class="agent-overlay" aria-hidden="true">
+            <div class="agent-socials">
+              <a href="#" class="agent-soc" aria-label="Marcus's Instagram">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              </a>
+              <a href="#" class="agent-soc" aria-label="Marcus's LinkedIn">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="agent-body">
+          <div class="agent-name">Marcus Chen-Ramirez</div>
+          <div class="agent-role">Senior Partner</div>
+          <div class="agent-kpis">
+            <div class="agent-kpi"><span class="v">$1.8B+</span><span class="k">Sales Volume</span></div>
+            <div class="agent-kpi"><span class="v">142</span><span class="k">Transactions</span></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="agent-card" data-reveal data-reveal-delay="2">
+        <div class="agent-photo">
+          <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&h=500&fit=crop&auto=format&q=80" alt="Isabella Vega-Martinez, Director of Estates at Coral & Atlantic" loading="lazy" />
+          <div class="agent-overlay" aria-hidden="true">
+            <div class="agent-socials">
+              <a href="#" class="agent-soc" aria-label="Isabella's Instagram">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              </a>
+              <a href="#" class="agent-soc" aria-label="Isabella's LinkedIn">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="agent-body">
+          <div class="agent-name">Isabella Vega-Martinez</div>
+          <div class="agent-role">Director of Estates</div>
+          <div class="agent-kpis">
+            <div class="agent-kpi"><span class="v">$890M+</span><span class="k">Sales Volume</span></div>
+            <div class="agent-kpi"><span class="v">98</span><span class="k">Transactions</span></div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     TESTIMONIALS
+═══════════════════════════════════════════════ -->
+<section class="testimonials" id="testimonials" aria-label="Client testimonials">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="tag" data-reveal>Client Stories</div>
+        <h2 class="display" data-reveal data-reveal-delay="1" style="font-size:clamp(2rem,3.5vw,3rem)">
+          Trusted by <em>Discerning</em><br />Clients
+        </h2>
+      </div>
+      <div class="section-head-r" data-reveal data-reveal-delay="2">
+        <p style="color:rgba(255,255,255,.5)">The experiences of our clients speak to our commitment to excellence, discretion, and unparalleled service in every transaction.</p>
+      </div>
+    </div>
+
+    <div class="testi-slider" aria-label="Client testimonials slider">
+      <div class="testi-track" id="testiTrack">
+        <!-- Slide 1 (3 cards) -->
+        <div class="testi-slide active" id="slide-0" aria-label="Testimonials page 1">
+          <article class="testi-card" data-reveal>
+            <div class="stars" aria-label="5 stars">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <blockquote class="quote">"Victoria understood exactly what we were looking for before we did. Her market knowledge is extraordinary, but it's her discretion and attention to detail that truly set her apart. We never felt rushed, and the result exceeded our expectations in every way."</blockquote>
+            <div class="testi-prop">Oceanfront Estate · Fisher Island</div>
+            <div class="testi-person">
+              <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=200&h=200&fit=crop&auto=format&q=80" alt="Robert Hartwell" loading="lazy" />
+              <div>
+                <span class="testi-name">Robert &amp; Catherine Hartwell</span>
+                <span class="testi-sub">Fisher Island Residents</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testi-card" data-reveal data-reveal-delay="1">
+            <div class="stars" aria-label="5 stars">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <blockquote class="quote">"When we decided to sell our family's historic estate, we knew we needed someone who understood its significance beyond the transaction. Isabella's knowledge of Coral Gables history and her network of qualified buyers made her the only choice. The process was seamless."</blockquote>
+            <div class="testi-prop">Granada Boulevard Estate · Coral Gables</div>
+            <div class="testi-person">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=200&h=200&fit=crop&auto=format&q=80" alt="Elena Vasquez-Wright" loading="lazy" />
+              <div>
+                <span class="testi-name">Elena Vasquez-Wright</span>
+                <span class="testi-sub">Coral Gables Estate Owner</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testi-card" data-reveal data-reveal-delay="2">
+            <div class="stars" aria-label="5 stars">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <blockquote class="quote">"Moving from London to Miami was a significant decision. Marcus made it effortless. His understanding of international transactions, combined with his genuine care for our family's needs, gave us complete confidence. We found not just a home, but a trusted advisor."</blockquote>
+            <div class="testi-prop">Faena House Penthouse · Mid-Beach</div>
+            <div class="testi-person">
+              <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=200&h=200&fit=crop&auto=format&q=80" alt="The Thompson Family" loading="lazy" />
+              <div>
+                <span class="testi-name">The Thompson Family</span>
+                <span class="testi-sub">Relocated from London</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Slide 2 (3 more cards) -->
+        <div class="testi-slide" id="slide-1" aria-label="Testimonials page 2">
+          <article class="testi-card">
+            <div class="stars" aria-label="5 stars">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <blockquote class="quote">"The team at Coral &amp; Atlantic achieved a sale price 8% above our initial listing expectation. Their staging recommendations, photography, and targeted marketing to international buyers made all the difference. An exceptional team."</blockquote>
+            <div class="testi-prop">Venetian Islands Estate · $18.2M Sale</div>
+            <div class="testi-person">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&h=200&fit=crop&auto=format&q=80" alt="David &amp; Sarah Kim" loading="lazy" />
+              <div>
+                <span class="testi-name">David &amp; Sarah Kim</span>
+                <span class="testi-sub">Venetian Islands Sellers</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testi-card">
+            <div class="stars" aria-label="5 stars">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <blockquote class="quote">"As a foreign national purchasing in Miami for the first time, the complexity of the process was daunting. Isabella guided us through every step — from legal structuring to furnishing the home — with patience, expertise, and genuine warmth."</blockquote>
+            <div class="testi-prop">Key Biscayne Villa · International Purchase</div>
+            <div class="testi-person">
+              <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&h=200&fit=crop&auto=format&q=80" alt="Sophia &amp; Laurent Moreau" loading="lazy" />
+              <div>
+                <span class="testi-name">Sophia &amp; Laurent Moreau</span>
+                <span class="testi-sub">Buyers from Paris, France</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testi-card">
+            <div class="stars" aria-label="5 stars">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <blockquote class="quote">"Our investment portfolio in Miami now includes four properties acquired through Coral &amp; Atlantic. Their market intelligence is second to none, and the returns have consistently outperformed projections. I recommend them without reservation."</blockquote>
+            <div class="testi-prop">Multi-Property Portfolio · Investment Advisory</div>
+            <div class="testi-person">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&h=200&fit=crop&auto=format&q=80" alt="James Whitfield" loading="lazy" />
+              <div>
+                <span class="testi-name">James Whitfield</span>
+                <span class="testi-sub">Portfolio Investor, NYC</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Controls -->
+      <div class="testi-controls">
+        <div class="testi-dots" role="tablist" aria-label="Testimonial pages">
+          <button class="dot active" data-slide="0" role="tab" aria-selected="true" aria-label="Page 1"></button>
+          <button class="dot" data-slide="1" role="tab" aria-selected="false" aria-label="Page 2"></button>
+        </div>
+        <div class="testi-arrows">
+          <button class="arr" id="tPrev" aria-label="Previous testimonials">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <button class="arr" id="tNext" aria-label="Next testimonials">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="proof-row" data-reveal>
+      <div class="proof-item">
+        <span class="v">500+</span>
+        <span class="k">Satisfied Clients</span>
+      </div>
+      <div class="proof-item">
+        <span class="v">98%</span>
+        <span class="k">Referral Rate</span>
+      </div>
+      <div class="proof-item">
+        <span class="v">4.9★</span>
+        <span class="k">Google Rating</span>
+      </div>
+      <div class="proof-item">
+        <span class="v">#1</span>
+        <span class="k">Miami Luxury Agency 2024</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     CTA BANNER
+═══════════════════════════════════════════════ -->
+<div class="cta-banner" aria-label="Call to action">
+  <div class="container">
+    <div class="cta-inner">
+      <div class="tag" data-reveal style="justify-content:center">Begin Your Journey</div>
+      <h2 class="display" data-reveal data-reveal-delay="1" style="font-size:clamp(2.2rem,5vw,4.2rem)">
+        Ready to Find Your<br /><em>Extraordinary Home?</em>
+      </h2>
+      <p data-reveal data-reveal-delay="2">Whether you're acquiring your dream residence, maximizing the value of your property, or exploring investment opportunities, our team of luxury specialists is prepared to guide you.</p>
+      <div class="cta-btns" data-reveal data-reveal-delay="3">
+        <a href="#contact" class="btn btn-slate">
+          Schedule a Private Consultation
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <a href="tel:+13055550199" class="btn btn-outline">(305) 555-0199</a>
+      </div>
+      <p class="cta-note">Complimentary, no-obligation consultation. Your privacy is our priority.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════
+     CONTACT
+═══════════════════════════════════════════════ -->
+<section class="contact" id="contact" aria-label="Contact us">
+  <div class="container">
+    <div class="contact-grid">
+
+      <!-- Info side -->
+      <div>
+        <div class="tag" data-reveal>Contact Information</div>
+        <h2 class="display" data-reveal data-reveal-delay="1" style="font-size:clamp(1.8rem,3vw,2.6rem)">
+          Speak with a<br /><em>Luxury Specialist</em>
+        </h2>
+        <div class="divider" data-reveal data-reveal-delay="1"></div>
+        <p data-reveal data-reveal-delay="2" style="font-size:.9rem;color:var(--mid);line-height:1.9;margin-bottom:38px">All inquiries are handled with absolute discretion. Our advisors respond within two business hours, six days a week.</p>
+
+        <div class="contact-cards">
+          <div class="contact-card" data-reveal data-reveal-delay="1">
+            <div class="contact-card-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.69 12 19.79 19.79 0 011.61 3.41 2 2 0 013.6 1.23h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.91 8.84a16 16 0 005.67 5.67l.96-.96a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7a2 2 0 011.72 2.02z"/></svg>
+            </div>
+            <div>
+              <div class="contact-card-label">Phone</div>
+              <div class="contact-card-val">
+                <a href="tel:+13055550199">(305) 555-0199 — Main</a>
+                <a href="tel:+13055550198">(305) 555-0198 — After Hours</a>
+              </div>
+            </div>
+          </div>
+          <div class="contact-card" data-reveal data-reveal-delay="2">
+            <div class="contact-card-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <div class="contact-card-label">Email</div>
+              <div class="contact-card-val">
+                <a href="mailto:hello@coralandatlantic.com">hello@coralandatlantic.com</a>
+                <a href="mailto:listings@coralandatlantic.com">listings@coralandatlantic.com</a>
+              </div>
+            </div>
+          </div>
+          <div class="contact-card" data-reveal data-reveal-delay="3">
+            <div class="contact-card-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <div class="contact-card-label">Office Address</div>
+              <div class="contact-card-val">
+                <p>1200 Brickell Avenue, Suite 1850</p>
+                <p>Miami, FL 33131</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hours-table" data-reveal>
+          <h5>Office Hours</h5>
+          <table>
+            <tr><td>Monday – Friday</td><td>9:00 AM – 7:00 PM</td></tr>
+            <tr><td>Saturday</td><td>10:00 AM – 5:00 PM</td></tr>
+            <tr><td>Sunday</td><td class="by-apt">By Appointment</td></tr>
+          </table>
+        </div>
+      </div>
+
+      <!-- Form side -->
+      <div class="contact-form-card" data-reveal>
+        <div class="tag" style="margin-bottom:12px">Send a Message</div>
+        <h3 class="display" style="font-size:1.75rem;margin-bottom:5px">Request a Private<br />Consultation</h3>
+        <p class="sub">An advisor will contact you within two business hours. All information kept strictly confidential.</p>
+
+        <form id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group" id="grp-firstName">
+              <label class="form-label" for="firstName">First Name <span style="color:var(--coral)">*</span></label>
+              <input class="form-input" type="text" id="firstName" name="firstName" placeholder="Jonathan" required autocomplete="given-name" />
+              <p class="form-error-msg" role="alert">Please enter your first name.</p>
+            </div>
+            <div class="form-group" id="grp-lastName">
+              <label class="form-label" for="lastName">Last Name <span style="color:var(--coral)">*</span></label>
+              <input class="form-input" type="text" id="lastName" name="lastName" placeholder="Hartwell" required autocomplete="family-name" />
+              <p class="form-error-msg" role="alert">Please enter your last name.</p>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group" id="grp-email">
+              <label class="form-label" for="email">Email Address <span style="color:var(--coral)">*</span></label>
+              <input class="form-input" type="email" id="email" name="email" placeholder="jonathan@example.com" required autocomplete="email" />
+              <p class="form-error-msg" role="alert">Please enter a valid email address.</p>
+            </div>
+            <div class="form-group" id="grp-phone">
+              <label class="form-label" for="phone">Phone Number</label>
+              <input class="form-input" type="tel" id="phone" name="phone" placeholder="(305) 000-0000" autocomplete="tel" />
+            </div>
+          </div>
+
+          <div class="form-group" id="grp-interest">
+            <label class="form-label" for="interest">I Am Interested In <span style="color:var(--coral)">*</span></label>
+            <select class="form-input form-select" id="interest" name="interest" required>
+              <option value="" disabled selected>Select your interest</option>
+              <option value="buying">Buying a Property</option>
+              <option value="selling">Selling a Property</option>
+              <option value="showing">Scheduling a Private Showing</option>
+              <option value="investment">Investment Advisory</option>
+              <option value="relocation">Relocation Services</option>
+              <option value="other">General Inquiry</option>
+            </select>
+            <p class="form-error-msg" role="alert">Please select an option.</p>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="budget">Approximate Budget</label>
+            <select class="form-input form-select" id="budget" name="budget">
+              <option value="" disabled selected>Select a range</option>
+              <option>Under $2M</option>
+              <option>$2M – $5M</option>
+              <option>$5M – $10M</option>
+              <option>$10M – $20M</option>
+              <option>$20M – $35M</option>
+              <option>$35M+</option>
+            </select>
+          </div>
+
+          <div class="form-group" id="grp-message">
+            <label class="form-label" for="message">Tell Us About Your Ideal Property <span style="color:var(--coral)">*</span></label>
+            <textarea class="form-input form-textarea" id="message" name="message" placeholder="Describe your vision — location, lifestyle preferences, timeline, and any must-have features..." required></textarea>
+            <p class="form-error-msg" role="alert">Please describe your ideal property.</p>
+          </div>
+
+          <div class="form-btn-row">
+            <button type="submit" class="btn btn-coral btn-full" id="submitBtn" aria-live="polite">
+              Send Private Inquiry
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+            <p class="form-note">By submitting, you agree to be contacted by a Coral &amp; Atlantic advisor. We never share your information with third parties.</p>
+            <div class="form-success" id="formSuccess" role="status" aria-live="polite">
+              ✓ &nbsp; Thank you for reaching out. A luxury specialist will contact you within two business hours.
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════════════ -->
+<footer aria-label="Site footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="logo">Coral &amp; Atlantic</span>
+        <p>Miami's most distinguished luxury real estate agency. For over 15 years, we've connected discerning clients with extraordinary properties that define waterfront living.</p>
+        <div class="footer-contacts">
+          <div class="fc">
+            <span>Call us anytime</span>
+            <a href="tel:+13055550199">(305) 555-0199</a>
+          </div>
+          <div class="fc">
+            <span>Email us</span>
+            <a href="mailto:hello@coralandatlantic.com">hello@coralandatlantic.com</a>
+          </div>
+          <div class="fc">
+            <span>Visit our office</span>
+            <p>1200 Brickell Avenue, Suite 1850<br />Miami, FL 33131</p>
+          </div>
+        </div>
+        <div class="footer-members">
+          <span class="lbl">Proud Member Of</span>
+          <p>Luxury Portfolio International<br />Leading Real Estate Companies of the World<br />Who's Who in Luxury Real Estate</p>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Properties</h4>
+        <ul>
+          <li><a href="#properties">Featured Listings</a></li>
+          <li><a href="#properties">Waterfront Estates</a></li>
+          <li><a href="#properties">Penthouses</a></li>
+          <li><a href="#properties">New Developments</a></li>
+          <li><a href="#properties">Condominiums</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#team">Our Team</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#contact">Careers</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#contact">Market Reports</a></li>
+          <li><a href="#contact">Buyer's Guide</a></li>
+          <li><a href="#contact">Seller's Guide</a></li>
+          <li><a href="#contact">Investment Guide</a></li>
+          <li><a href="#contact">Blog</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Coral &amp; Atlantic. All rights reserved. Licensed Florida Real Estate Broker — FL Lic. #BK3429518</p>
+      <div class="footer-socials" aria-label="Social media links">
+        <a href="#" class="fsoc" aria-label="Follow us on Instagram">Ig</a>
+        <a href="#" class="fsoc" aria-label="Connect on LinkedIn">Li</a>
+        <a href="#" class="fsoc" aria-label="Follow us on Facebook">Fb</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════════════════════════════════════════════
+     PROPERTY MODAL
+═══════════════════════════════════════════════ -->
+<div class="modal-overlay" id="propModal" role="dialog" aria-modal="true" aria-label="Property details">
+  <div class="modal" id="modalInner">
+    <button class="modal-close" id="modalClose" aria-label="Close property details">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <div class="modal-img">
+      <img id="modalImg" src="" alt="Property image" loading="lazy" />
+    </div>
+    <div class="modal-body">
+      <div class="modal-left">
+        <div class="price" id="mPrice"></div>
+        <div class="loc" id="mLoc"></div>
+        <div class="name" id="mName"></div>
+        <div class="addr" id="mAddr"></div>
+        <p id="mDesc"></p>
+        <div class="modal-stats-grid">
+          <div class="modal-stat-box"><span class="val" id="mBeds"></span><span class="key">Bedrooms</span></div>
+          <div class="modal-stat-box"><span class="val" id="mBaths"></span><span class="key">Bathrooms</span></div>
+          <div class="modal-stat-box"><span class="val" id="mSqft"></span><span class="key">Sq. Ft.</span></div>
+        </div>
+        <a href="#contact" class="btn btn-coral btn-full" id="mCTA" onclick="closeModal()">
+          Request a Showing
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+      <div class="modal-right">
+        <div class="modal-features">
+          <h4>Property Highlights</h4>
+          <ul id="mFeatures"></ul>
+        </div>
+        <div class="modal-agent" id="mAgentBox">
+          <img id="mAgentImg" src="" alt="Agent photo" loading="lazy" />
+          <div>
+            <div class="modal-agent-name" id="mAgentName"></div>
+            <div class="modal-agent-title" id="mAgentTitle"></div>
+            <div class="modal-agent-phone" id="mAgentPhone"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
